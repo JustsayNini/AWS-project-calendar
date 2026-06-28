@@ -1,0 +1,221 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: rgb(10, 10, 10);
+    color: rgb(225, 225, 225);
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#fullCalendar{
+    width: 95%;
+    height:90vh;
+    margin: 2vh 2.5%;
+    padding: 2vh 4vw;
+
+    background-color:rgb(20, 20, 20);
+    border: hidden;
+    border-radius: 1.5vw;
+    box-shadow: 0 0 0.3vw rgb(64, 63, 63);
+
+}
+
+#fullCalendar caption{
+    font-weight: bold;
+    font-size: 2.5rem;
+    margin: 1vh auto;
+}
+
+#fullCalendar thead tr th{
+    border-bottom: 1px solid rgba(180, 180, 180, 0.15);
+    height: 10vh;
+    width: 14.30%;
+
+    text-align: center;
+    font-size: 1.23rem;
+    color:rgb(144, 144, 144);
+}
+
+/* #fullCalendar tbody{
+    
+} */
+
+#fullCalendar tbody tr td{
+    border: none;
+    border-radius: 2vw;
+
+    font-weight: bold;
+    text-align: center;
+
+    height: 20%;
+    width: 14.30%;
+    overflow-y: scroll;
+
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+#fullCalendar tbody tr td:not(.disabled):hover{
+    background-color: rgba(180, 180, 180, 0.15);
+    box-shadow: 0 0 0.4vw 0 rgb(116, 116, 116);
+    transform: scale(0.9);
+    cursor: pointer;
+}
+
+.disabled{
+    color: rgb(91, 89, 89);
+}
+
+.calenderFormDiv{
+    height: 80vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.calenderFormDiv h1{
+    font-size: 2.5rem;
+}
+
+#item-form{
+    border: hidden;
+    border-radius: 2vw;
+    box-shadow: 0 0 1vw rgb(0, 0, 0);
+    height: 90%;
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#title{
+    appearance: none;
+    border: hidden;
+    border-radius: 2vw;
+    width: 60%;
+    height: 5vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.5rem;
+    color: rgb(54, 54, 54);
+    text-align: center;
+
+    background-color: rgb(168, 168, 168);
+    transition: box-shadow 0.3s ease;
+
+}
+
+#title:focus, #title:hover{
+    outline: none;
+    box-shadow: 0 0 0.4vw 0 rgb(116, 116, 116);
+    cursor: pointer;
+}
+
+.item-button, #eventSubmit-button, #taskSubmit-button{
+    appearance: none;
+    border: hidden;
+    border-radius: 1.5vw;
+    background-color: rgb(179, 179, 179);
+
+    width: 10vw;
+    height: 6vh;
+    transition: box-shadow 0.3s ease;
+
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-align: center;
+
+
+}
+
+.item-button:hover, #eventSubmit-button:hover, #taskSubmit-button:hover{
+    cursor: pointer;
+    box-shadow: 0 0 0.4vw 0 rgb(116, 116, 116);
+
+}
+
+.initial-div{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 30%;
+    width: 80%;
+}
+
+#detailsDiv{
+    border-radius: 2vw;
+    padding:3vh 2vw;
+    background-color: rgba(180, 180, 180, 0.15);
+    overflow-y: scroll;
+
+    width: 80%;
+    height: 60%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+
+}
+
+.event-dateTitle, .event-timeTitle, .event-detailsTitle{
+    font-size: 1.35rem;
+    font-weight: bold;
+    color: #bcbcbc;
+    margin: 2vh auto;
+}
+
+.event-text{
+    width: 80%;
+    margin: 3vh auto;
+}
+
+input[type="date"], input[type="time"]{
+    appearance: none;
+    background-color: #bcbcbc;
+    border: hidden;
+    border-radius: 2vw;
+    padding: 1vh 1vw;
+    margin: auto 1vw;
+    transition: box-shadow 0.3s ease;
+}
+
+textarea{
+    background-color: #bcbcbc;
+    border: hidden;
+    border-radius: 0.5vw;
+    width: 100%;
+    height: 20vh;
+    text-align: center;
+    padding: 3vh 3vw;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #131313;
+    font-size: 1.1rem;
+    transition: box-shadow 0.3s ease;
+}
+
+input[type="date"]:hover, input[type="date"]:focus, input[type="time"]:hover,input[type="time"]:focus, textarea:hover, textarea:focus{
+    outline: none;
+    box-shadow: 0 0 0.4vw 0 rgb(116, 116, 116);
+    cursor: pointer;
+}
+
+#eventSubmit-button, #taskSubmit-button{
+    margin: auto 1vw;
+    
+}
+
+.task-badge{
+    background-color: #353951;
+
+}
+
+.event-badge{
+    background-color: #8b8dea;
+}
